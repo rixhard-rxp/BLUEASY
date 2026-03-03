@@ -1,0 +1,492 @@
+body {
+    margin: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*///////////// */
+/*    Header    */
+/*///////////// */
+
+header {
+    background-image: url(../assets/images/Fondo.png);
+    background-size: cover;
+    height: 600px;
+    margin: 0%;
+}
+
+h1 {
+    color: white;
+    font-size: 22px;
+    font-family: 'Noto Sans';
+}
+
+.E {
+    color: rgb(89, 190, 249);
+}
+
+.nav1 {
+    display: flex;
+    align-items: center;
+    background-color: #434a52de;
+    padding: 2% 20%;
+    justify-content: space-between;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+}
+
+li {
+    list-style: none;
+}
+
+.nav1button {
+    margin-left: 2px;
+    padding: 2px 10px;
+    background: transparent;
+    color: white;
+    font-size: 12px;
+    border-color: transparent;
+}
+
+.active {
+    background: transparent;
+    padding: 2px 10px;
+    color: rgb(89, 190, 249);
+    border-color: rgb(89, 190, 249);
+}
+
+.titulosHeaderPrincipal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 11%;
+}
+
+h2 {
+    color: white;
+    font-family: 'Noto Sans';
+    font-weight: 100;
+    margin: 3px 6px;
+    font-size: 30px;
+}
+
+.titulosHeader {
+    background-color: #434a52de;
+    margin: 5px;
+}
+
+
+/*///////////// */
+/* Contenedor 1 */
+/*///////////// */
+
+.contenedor1 {
+    background-color: rgb(89, 190, 249);
+    display: flex;
+    color: white;
+    padding: 9% 16% 3% 16%;
+}
+
+.coffee,
+.instant,
+.serious,
+.frame {
+    margin: 5px;
+}
+
+.coffee,
+.instant,
+.serious,
+.frame,
+p {
+    font-size: 12px;
+}
+
+.coffee,
+.instant,
+.serious,
+.frame,
+h3 {
+    font-family: 'Noto Sans';
+    font-size: medium;
+    font-weight: 500;
+}
+
+
+/*///////////// */
+/* Contenedor 2 */
+/*///////////// */
+
+.contenedor2 {
+    padding: 3% 16%;
+}
+
+.nav2 {
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+}
+
+.active2 {
+    background: transparent;
+    padding: 2px 10px;
+    color: rgb(89, 190, 249);
+    border-color: rgb(89, 190, 249);
+    font-size: 10px;
+}
+
+.nav2button {
+    background-color: white;
+    border: none;
+    font-size: 10px;
+}
+
+h4 {
+    font-family: 'Noto Sans';
+    font-weight: 200;
+    font-size: 25px;
+    margin: 0;
+}
+
+.imagesGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 25%);
+    grid-template-rows: repeat(2, 50%);
+    gap: 20px;
+}
+
+.imagesGrid img {
+    width: 200px;
+}
+
+
+/*///////////// */
+/* Contenedor 3 */
+/*///////////// */
+
+.contenedor3 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 60px 290px;
+    background-color: #515F67;
+}
+
+.contenedor3 .leftContenedor3 {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+    padding: 0 70px 0 0;
+    line-height: 1.9;
+}
+
+.contenedor3 .leftContenedor3 .titulo {
+    font-size: 20px;
+}
+
+.contenedor3 .leftContenedor3 button {
+    border: 2px solid #353F46;
+    color: #353F46;
+    text-align: center;
+    background-color: transparent;
+    padding: 7px 20px;
+    font-size: 10px;
+
+}
+
+.contenedor3 .videoSeccion {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.contenedor3 .videoSeccion img {
+    width: 420px;
+}
+
+
+/*///////////// */
+/* Contenedor 4 */
+/*///////////// */
+
+.contenedor4 {
+    display: grid;
+    grid-template-columns: 90% 7%;
+    padding: 3% 16%;
+    background-color: #4BCAFF;
+}
+
+.contenedor4 .Twitter {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    padding: 0 70px 0 0;
+    line-height: 1.9;
+}
+
+.contenedor4 .Twitter .titulo {
+    font-size: 20px;
+    line-height: 3;
+}
+
+.textoTwitter {
+    font-size: 18px;
+}
+
+.contenedor4 .logoTwitter {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    padding-top: 40px;
+}
+
+.contenedor4 .logoTwitter img {
+    width: 20px;
+}
+
+
+/*///////////// */
+/* Contenedor 5 */
+/*///////////// */
+
+.contenedor5 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 3% 16%;
+    background-image: url('../assets/images/bg_whoIs.png');
+    background-position: center;
+    background-size: cover;
+    color: white;
+}
+
+.leftContenedor5 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 70px 0 0;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.leftContenedor5 .titulo {
+    font-size: 20px;
+    line-height: 3;
+    font-family: 'Noto Sans';
+}
+
+.segundo-texto {
+    align-items: center;
+    justify-content: flex-start;
+    padding: 70px 0 0 0px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+.segundo-texto .iconosRedes {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.segundo-texto .iconosRedes img {
+    width: 50px;
+}
+
+.contenedor6 {
+    display: grid;
+    grid-template-columns: 90% 7%;
+    padding: 3% 16%;
+    background-color: #ffffff;
+}
+
+.contenedor6 .texto-testimonios {
+    color: #353F46;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    padding: 0 70px 0 0;
+    line-height: 1.9;
+}
+
+.contenedor6 .texto-testimonios .titulo {
+    font-size: 20px;
+    line-height: 3;
+}
+
+.contenedor6 .texto-testimonios .autor {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #4BCAFF;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 20px;
+}
+
+.contenedor6 .logo-twitter {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    padding-top: 40px;
+}
+
+.contenedor6 .logo-twitter img {
+    width: 20px;
+}
+
+.contenedor7 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 3% 16%;
+    background-image: url(../assets/images/bg_contact.png);
+    background-position: center;
+    background-size: cover;
+}
+
+.contenedor7 .contact {
+    grid-column: 1 / 3;
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 20px;
+}
+
+.contenedor7 .formulario1 {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 70px 0 0;
+    font-size: 12px;
+}
+
+.contenedor7 .formulario1 input {
+    padding: 5px;
+    margin-bottom: 20px;
+    border: 2px solid white;
+    border-radius: 0px;
+    background-color: transparent;
+    height: 30px;
+
+}
+
+.contenedor7 .textoFormulario {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0 0 20px;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.contenedor7 .formulario2 {
+    color: white;
+    padding: 10px 0 0 0px;
+    font-size: 12px;
+    grid-column: 1 / 3;
+}
+
+.contenedor7 .formulario2 textarea {
+    padding: 5px;
+    margin-bottom: 20px;
+    border: 2px solid white;
+    border-radius: 0px;
+    background-color: transparent;
+    width: 95%;
+}
+
+.contenedor7 .formulario2 button {
+    border: 2px solid #4BCAFF;
+    color: #ffffff;
+    text-align: center;
+    background-color: #4BCAFF;
+    padding: 7px 20px;
+    font-size: 15px;
+    width: 30%;
+    height: 50px;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 3% 16%;
+    background-color: #353F47;
+    color: #4B5961;
+    font-size: 10px;
+}
+
+.footer .enlaces {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 5px;
+}
+
+.footer .enlaces a {
+    text-decoration: none;
+    color: #4B5961;
+    font-size: 10px;
+    border: 2px solid transparent;
+}
+
+.footer .coppy {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+}
+
+
+/* ///////////// */
+/* ///////////// */
+/* Media Queries */
+/* ///////////// */
+/* ///////////// */
+
+@media (max-width: 920px) {
+
+    /* Header */
+
+    header {
+        height: 400px;
+    }
+
+    .nav1 {
+        padding: 2% 15%;
+
+    }
+
+
+    /* Contenedor 2 */
+
+    .imagesGrid img {
+        width: 110px;
+    }
+
+
+    /* Contenedor 3 */
+
+    .contenedor3 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        padding: 3% 16%;
+        background-color: #515F67;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contenedor3 .videoSeccion {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-top: 3%;
+    }
+
+    .contenedor4 .Twitter {
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 12px;
+        padding: 0 7px;
+        line-height: 1.9;
+    }
+
+}
