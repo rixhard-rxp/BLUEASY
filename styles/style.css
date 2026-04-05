@@ -455,11 +455,18 @@ h4 {
 
     }
 
+    h2 {
+        color: white;
+        font-family: 'Noto Sans';
+        font-weight: 100;
+        margin: 3px 6px;
+        font-size: 25px;
+    }
 
     /* Contenedor 2 */
 
     .imagesGrid img {
-        width: 110px;
+        width: 150px;
     }
 
 
@@ -467,7 +474,7 @@ h4 {
 
     .contenedor3 {
         display: grid;
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(1, 1fr);
         padding: 3% 16%;
         background-color: #515F67;
         display: flex;
@@ -489,4 +496,112 @@ h4 {
         line-height: 1.9;
     }
 
+}
+
+
+@media (max-width: 768px) {
+
+    /* Header */
+
+    .nav1 {
+        display: flex;
+        align-items: center;
+        background-color: #434a52de;
+        padding: 2% 5%;
+        justify-content: space-between;
+    }
+
+    /* Contenedor 1 */
+
+    .contenedor1 {
+        background-color: rgb(89, 190, 249);
+        display: flex;
+        flex-wrap: wrap;
+        color: white;
+        padding: 9% 16% 3% 16%;
+    }
+
+    /* Contenedor 2 */
+
+    .contenedor2 {
+        padding: 3% 5%;
+    }
+
+    .imagesGrid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        gap: 20px 0px;
+    }
+
+    .imagesGrid img {
+        width: 120px;
+    }
+
+    /* Contenedor 4 */
+
+    .textoTwitter {
+        font-size: 14px;
+    }
+
+    /* Contenedor 5 */
+
+    .contenedor5 {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        padding: 5% 16%;
+    }
+
+    .segundo-texto {
+        padding: 20px 0 0 0px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    /* Header */
+
+    header {
+        height: 300px;
+    }
+
+    ul {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    h2 {
+        color: white;
+        font-family: 'Noto Sans';
+        font-weight: 100;
+        font-size: 16px;
+    }
+
+    /* Contenedor 2 */
+
+    .imagesGrid img {
+        width: 90px;
+    }
+
+    /* Contenedor 3 */
+
+    .contenedor3 .videoSeccion img {
+        width: 390px;
+    }
+
+    /* Contenedor 7 */
+
+    .contenedor7 {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        padding: 3% 16%;
+        background-image: url(../assets/images/bg_contact.png);
+        background-position: center;
+        background-size: cover;
+    }
+
+    .contenedor7 .textoFormulario {
+        grid-column: 1 / 3;
+    }
 }
